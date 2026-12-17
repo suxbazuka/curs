@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="SmartHome.Core/SmartHome.Core.csproj" />
+  <Project Path="SmartHome.UI/SmartHome.UI.csproj" />
+</Solution>
